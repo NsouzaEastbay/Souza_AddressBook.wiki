@@ -5,11 +5,11 @@ A.2) List of Classes:
 
 AddressBookApplication(): The class that holds the main function which calls the menu on the running of the program.
 
-AddressBook(): 
+AddressBook(): The class responsible for storing any entry to an array list that will store everything input as well as import data from a file, remove entries, and find entries. Most of these functions are quick as only the list function does anything other than append to a list as the list function is what is responsible for sorting a list that will be displayed to the user. This allows for O(1) insertion and O(N) removal time because insertion adds to the end of an array and removal works by removing that specific entry's index which means other entries must be moved. There is also an array that is stored which is responsible for saving the index numbers of any entries that are found using find so that removal is simple as to just need to remove that entry's index number from the list. 
 
 Menu(): The class called by AddressBookApplication that prompts the user for what action they which to take. The class takes in a user input and uses that to call the appropriate function as well as collect the data that needs to be passed to that function such as the information to create an address entry if b is selected, the name of the file that will be imported if a is selected, and the part of the last name that will be searched to either find the entry or find entries for removal.
 
-AddressEntry(): Class responsible for constructing the entry before it is added to the list as well as 
+AddressEntry(): Class responsible for constructing the entry before it is added to the list as well as writing that data to a string. This class also has all of the getters and setters that are used by the program. 
 
 
 Section B: JavaDoc URL: https://nsouzaeastbay.github.io/Souza_AddressBook/
