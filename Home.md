@@ -13,7 +13,7 @@ Menu():
 AddressEntry():
 
 
-Section B: JavaDoc URL: [[Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.](https://nsouzaeastbay.github.io/Souza_AddressBook/)](https://nsouzaeastbay.github.io/Souza_AddressBook/)
+Section B: JavaDoc URL: https://nsouzaeastbay.github.io/Souza_AddressBook/
 
 Section C: UML/Design contains the following.
 C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
