@@ -1,5 +1,3 @@
-A.2) List of Classes: with brief description of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminology where n is the number of entries.
-
 Section A: Description
 A.1) State of the System: The system works to the specifications that are given. A user can choose from a list on the main menu the action they which to take which includes adding entries from an outside file, adding a new entry, removing an entry, find a specific entry, and listing all entries. There is also the option to end the program from that menu. The saving of all the entries does not persist between runs of the program but while the program is running all entered entries, whether from an outside file or from the user directly are stored in a list that is sorted by the contact's last name. 
  
