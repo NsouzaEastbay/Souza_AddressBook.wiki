@@ -9,7 +9,7 @@ AddressBook():
 
 Menu(): The class called by AddressBookApplication that prompts the user for what action they which to take. The class takes in a user input and uses that to call the appropriate function as well as collect the data that needs to be passed to that function such as the information to create an address entry if b is selected, the name of the file that will be imported if a is selected, and the part of the last name that will be searched to either find the entry or find entries for removal.
 
-AddressEntry(): Class responsible for 
+AddressEntry(): Class responsible for constructing the entry before it is added to the list as well as 
 
 
 Section B: JavaDoc URL: https://nsouzaeastbay.github.io/Souza_AddressBook/
