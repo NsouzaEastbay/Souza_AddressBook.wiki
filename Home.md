@@ -42,6 +42,7 @@ D.4)
 
 
 Section E: Commit History
+![image](https://github.com/NsouzaEastbay/Souza_AddressBook/assets/142674441/a1ce64ea-a73e-43bf-b4dc-cfd901821dac)
 ![image](https://github.com/NsouzaEastbay/Souza_AddressBook/assets/142674441/67d42558-735d-4d68-98c5-06b9a8420bb5)
 
 
