@@ -41,6 +41,8 @@ D.4)
 ![image](https://github.com/NsouzaEastbay/Souza_AddressBook/assets/142674441/0418cbc5-6173-4c9f-ba6f-17fb31c5c1db)
 
 
-Section E: Commit History[ Screen shots showing the GitHub repository commit](http://borg.csueastbay.edu/~grewe/CS401/Projects/GIthubCommits.html)s,[ Show Code tree](http://borg.csueastbay.edu/~grewe/CS401/Projects/CodeTree.html)
+Section E: Commit History
+![image](https://github.com/NsouzaEastbay/Souza_AddressBook/assets/142674441/67d42558-735d-4d68-98c5-06b9a8420bb5)
+
 
 Section F: Demonstrate Project Create YouTube video and give link in this section - The video must have clearly visible screen and text AND must include audio. You need to actively run your code and step through the steps discussed in D.1- D.4 which will show the full use of the program.
