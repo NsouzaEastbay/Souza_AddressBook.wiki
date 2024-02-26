@@ -47,4 +47,4 @@ Section E: Commit History
 
 
 
-Section F: Demonstrate Project Create YouTube video and give link in this section - The video must have clearly visible screen and text AND must include audio. You need to actively run your code and step through the steps discussed in D.1- D.4 which will show the full use of the program.
+Section F: Demonstrate Project: https://youtu.be/7aP1P4NgR-E
