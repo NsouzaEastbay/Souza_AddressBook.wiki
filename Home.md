@@ -1,14 +1,15 @@
 Section A: Description
 A.1) State of the System: The system works to the specifications that are given. A user can choose from a list on the main menu the action they which to take which includes adding entries from an outside file, adding a new entry, removing an entry, find a specific entry, and listing all entries. There is also the option to end the program from that menu. The saving of all the entries does not persist between runs of the program but while the program is running all entered entries, whether from an outside file or from the user directly are stored in a list that is sorted by the contact's last name. 
  
-A.2) List of Classes: 
+A.2) List of Classes:
+
 AddressBookApplication(): The class that holds the main function which calls the menu on the running of the program.
 
 AddressBook(): 
 
-Menu():
+Menu(): The class called by AddressBookApplication that prompts the user for what action they which to take. The class takes in a user input and uses that to call the appropriate function as well as collect the data that needs to be passed to that function such as the information to create an address entry if b is selected, the name of the file that will be imported if a is selected, and the part of the last name that will be searched to either find the entry or find entries for removal.
 
-AddressEntry():
+AddressEntry(): Class responsible for 
 
 
 Section B: JavaDoc URL: https://nsouzaeastbay.github.io/Souza_AddressBook/
