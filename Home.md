@@ -14,8 +14,8 @@ AddressEntry(): Class responsible for constructing the entry before it is added 
 
 Section B: JavaDoc URL: https://nsouzaeastbay.github.io/Souza_AddressBook/
 
-Section C: UML/Design contains the following.
-C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
+Section C: UML/Design
+C.1) ![image](https://github.com/NsouzaEastbay/Souza_AddressBook/assets/142674441/df25a775-ba18-4a96-8a38-090a95d3e9e9)
 
 Section D: Working Screenshots:
 [ProgramOutput.pdf](https://github.com/NsouzaEastbay/Souza_AddressBook/files/14407185/ProgramOutput.pdf)
